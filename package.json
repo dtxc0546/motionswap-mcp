@@ -1,0 +1,37 @@
+{
+  "name": "motionswap-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for AI video character swap pre-flight audits, replacement direction prompt engineering, and credit planning — powered by MotionSwap.org",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "motionswap-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-video",
+    "character-swap",
+    "motion-transfer",
+    "face-swap",
+    "outfit-swap",
+    "product-swap",
+    "kling",
+    "wan",
+    "motionswap"
+  ],
+  "homepage": "https://motionswap.org/",
+  "author": "MotionSwap (motionswap.org)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dtxc0546/motionswap-mcp.git"
+  }
+}

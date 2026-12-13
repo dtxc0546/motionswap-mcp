@@ -1,0 +1,20 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      defaultResolution:
+        type: string
+        description: Optional default render resolution ('720p' for Kling 4.0 Flash or '480p' for Wan 3.0)
+      defaultCameraMode:
+        type: string
+        description: Optional default camera mode ('lock_original' or 'match_reference')
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'motionswap-mcp'],
+      env: {
+        ...(config.defaultResolution ? { MOTIONSWAP_DEFAULT_RESOLUTION: config.defaultResolution } : {}),
+        ...(config.defaultCameraMode ? { MOTIONSWAP_DEFAULT_CAMERA_MODE: config.defaultCameraMode } : {})
+      }
+    })
